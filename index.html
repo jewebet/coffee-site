@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня «Зерно»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Зерно</a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#menu" class="nav__link">Меню</a></li>
+          <li><a href="#about" class="nav__link">О нас</a></li>
+          <li><a href="#faq" class="nav__link">Вопросы</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__buttons">
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Сменить тему">Тёмная тема</button>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Свежий кофе каждое утро</h1>
+        <p class="hero__text">Обжариваем зерно сами и варим кофе с 8 утра. Заходите за чашкой перед парами или работой.</p>
+        <a href="#menu" class="btn">Смотреть меню</a>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="container">
+        <h2 class="section-title">Меню</h2>
+        <div class="tabs">
+          <button class="tabs__btn tabs__btn--active" type="button" data-tab="coffee">Кофе</button>
+          <button class="tabs__btn" type="button" data-tab="tea">Чай</button>
+          <button class="tabs__btn" type="button" data-tab="dessert">Десерты</button>
+        </div>
+
+        <div class="cards cards--active" data-content="coffee">
+          <article class="card">
+            <h3 class="card__title">Эспрессо</h3>
+            <p class="card__text">Классический крепкий кофе, 40 мл.</p>
+            <p class="card__price">150 ₽</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Капучино</h3>
+            <p class="card__text">Эспрессо с молочной пеной, 300 мл.</p>
+            <p class="card__price">230 ₽</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Латте</h3>
+            <p class="card__text">Мягкий кофе с большим количеством молока, 350 мл.</p>
+            <p class="card__price">250 ₽</p>
+          </article>
+        </div>
+
+        <div class="cards" data-content="tea">
+          <article class="card">
+            <h3 class="card__title">Чёрный чай</h3>
+            <p class="card__text">Ассам с чабрецом, чайник 400 мл.</p>
+            <p class="card__price">180 ₽</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Зелёный чай</h3>
+            <p class="card__text">Сенча с жасмином, чайник 400 мл.</p>
+            <p class="card__price">180 ₽</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Облепиховый</h3>
+            <p class="card__text">Облепиха, мёд и апельсин, 400 мл.</p>
+            <p class="card__price">220 ₽</p>
+          </article>
+        </div>
+
+        <div class="cards" data-content="dessert">
+          <article class="card">
+            <h3 class="card__title">Чизкейк</h3>
+            <p class="card__text">Нью-Йорк с ягодным соусом.</p>
+            <p class="card__price">270 ₽</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Круассан</h3>
+            <p class="card__text">Сливочный, печём каждое утро.</p>
+            <p class="card__price">160 ₽</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Брауни</h3>
+            <p class="card__text">Шоколадный с грецким орехом.</p>
+            <p class="card__price">190 ₽</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <article class="about__text">
+          <h2 class="section-title">О нас</h2>
+          <p>Мы открылись в 2021 году как маленькая кофейня у университета. Сейчас у нас работает шесть бариста, а зерно мы закупаем напрямую у фермеров из Бразилии и Эфиопии.</p>
+          <p>В зале есть розетки и быстрый Wi-Fi, поэтому у нас удобно учиться и работать.</p>
+        </article>
+        <aside class="about__facts">
+          <h3 class="about__subtitle">Коротко</h3>
+          <ul>
+            <li><strong>5 лет</strong> работаем</li>
+            <li><strong>12 сортов</strong> зерна</li>
+            <li><strong>300+</strong> гостей в день</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">Частые вопросы</h2>
+        <details class="faq__item">
+          <summary>Есть ли скидка студентам?</summary>
+          <p>Да, скидка 10% по студенческому билету на все напитки.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Можно ли взять кофе с собой?</summary>
+          <p>Конечно. Если прийти со своей кружкой, сделаем скидку 20 ₽.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Есть ли растительное молоко?</summary>
+          <p>Есть овсяное, кокосовое и миндальное, доплата 50 ₽.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="container contacts__inner">
+        <div class="contacts__info">
+          <h2 class="section-title">Контакты</h2>
+          <address>
+            г. Казань, ул. Пушкина, 12<br>
+            <a href="tel:+79990000000">+7 (999) 000-00-00</a><br>
+            <a href="mailto:hello@zerno.example">hello@zerno.example</a>
+          </address>
+          <p>Работаем ежедневно с <time datetime="08:00">8:00</time> до <time datetime="22:00">22:00</time></p>
+        </div>
+
+        <form class="form" id="form" novalidate>
+          <h3 class="form__title">Забронировать столик</h3>
+          <label class="form__label">
+            Имя
+            <input class="form__input" type="text" name="name" id="name" placeholder="Иван">
+          </label>
+          <label class="form__label">
+            Email
+            <input class="form__input" type="email" name="email" id="email" placeholder="ivan@mail.ru">
+          </label>
+          <label class="form__label">
+            Количество гостей
+            <input class="form__input" type="number" name="guests" id="guests" min="1" max="10" value="2">
+          </label>
+          <p class="form__message" id="formMessage"></p>
+          <button class="btn" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Кофейня «Зерно»</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
